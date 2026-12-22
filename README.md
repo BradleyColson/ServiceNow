@@ -82,7 +82,4 @@ Most Tier 1 service desk calls close in **\~5 minutes**, while escalated Tier 2/
 
 ---
 
-## How to Reproduce
 
-1. Import `it_service_desk_tickets.csv` into **MySQL 8.0+** using the schema and `LOAD DATA INFILE` template in `it_sla_analysis.sql` (converting blank `escalation_resolution_hours` to `NULL` via `NULLIF`).
-2. Run sections **1–5** of `it_sla_analysis.sql` to reproduce every KPI, FCR/escalation comparison, bottleneck rank, Monday surge, and monthly MoM trend, then connect the views to **Excel**, **Power BI**, or **Tableau**.
